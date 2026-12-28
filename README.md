@@ -27,18 +27,20 @@
 ---
 
 
+
 ### 💻 Programming & Data Science
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python"/>
-  <img src="https://skillicons.dev/icons?i=numpy" height="40" alt="NumPy"/>
-  <img src="https://skillicons.dev/icons?i=pandas" height="40" alt="Pandas"/>
-  <img src="https://skillicons.dev/icons?i=matplotlib" height="40" alt="Matplotlib"/>
-  <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="Scikit-learn"/>
-  <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" height="45" alt="Python and PyTorch"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="45" alt="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="45" alt="Matplotlib"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="45" alt="Scikit-learn"/>
 </p>
 
 **Skills:** Python | NumPy | Pandas | Matplotlib | Scikit-learn | PyTorch | Data Cleaning | EDA | Data Visualization
+
 
 
 ### 🤖 Artificial Intelligence & Machine Learning
@@ -57,11 +59,15 @@
 - LangChain
 - Gemini API and LLM Integration
 
+
 ### ☁️ DevOps & Cloud Computing
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash,git,github,jenkins,ansible,grafana](https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash,git,github,jenkins,ansible,grafana)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash,git,github,jenkins,ansible,grafana&theme=dark" height="45" alt="DevOps and Cloud technologies"/>
+</p>
 
-AWS | EC2 | S3 | IAM | VPC | Docker | Kubernetes | Linux | Shell Scripting | Git | Jenkins | Ansible | Grafana
+**Skills:** AWS | EC2 | S3 | IAM | VPC | Docker | Kubernetes | Linux | Shell Scripting | Git | Jenkins | Ansible | Grafana
+
 
 ---
 
@@ -99,24 +105,51 @@ AWS | EC2 | S3 | IAM | VPC | Docker | Kubernetes | Linux | Shell Scripting | Git
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=pramodavhad2004&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=pramodavhad2004\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pramodavhad2004&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pramodavhad2004\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=pramodavhad2004&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pramodavhad2004&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Top Languages"
+  />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=pramodavhad2004&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=pramodavhad2004\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=pramodavhad2004&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak Stats"
+  />
+</p>
 
 ---
 
+
+
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://linkedin.com/in/pramod-avhad31-devops](https://linkedin.com/in/pramod-avhad31-devops)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40"/>   \</a>   \<a href="[https://github.com/pramodavhad2004](https://github.com/pramodavhad2004)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40"/>   \</a> \</p>
+<p align="left">
+  <a href="https://linkedin.com/in/pramod-avhad31-devops" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="40" alt="LinkedIn"/>
+  </a>
 
-📧 **Email:** [pramodavhad446@gmail.com](mailto\:pramodavhad446@gmail.com)
+  <a href="https://github.com/pramodavhad2004" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub"/>
+  </a>
+</p>
+
+📧 **Email:** [pramodavhad446@gmail.com](mailto:pramodavhad446@gmail.com)
 
 💻 **GitHub:** [github.com/pramodavhad2004](https://github.com/pramodavhad2004)
 
 ---
 
-\<p align="center">
-&#x20; ⭐ Learning Every Day | Building Real-World Projects | Growing as an AI/ML Engineer
-\</p>
+<p align="center">
+  ⭐ Learning Every Day | Building Real-World Projects | Growing as an AI/ML Engineer
+</p>
