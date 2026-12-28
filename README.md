@@ -1,16 +1,15 @@
-# Hi 👋, I'm Pramod Sanjay Avhad
 
-\<h3 align="center">
-&#x20; AI/ML Engineer | Data Science | Python Developer | Generative AI | DevOps & AWS Cloud
-\</h3>
+<h3 align="center">
+  AI/ML Engineer | Data Science | Python Developer | Generative AI | DevOps & AWS Cloud
+</h3>
 
-\<p align="center">
-&#x20; Passionate about building intelligent applications, analyzing data, developing AI solutions, and automating cloud infrastructure.
-\</p>
+<p align="center">
+  Passionate about building intelligent applications, analyzing data, developing AI solutions, and automating cloud infrastructure.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=pramodavhad2004&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=pramodavhad2004\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pramodavhad2004&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 ---
 
@@ -27,13 +26,20 @@
 
 ---
 
-## 🛠️ Technical Skills
 
 ### 💻 Programming & Data Science
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="40"/>   \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" height="40"/>   \<img src="[https://skillicons.dev/icons?i=pandas](https://skillicons.dev/icons?i=pandas)" height="40"/>   \<img src="[https://skillicons.dev/icons?i=matplotlib](https://skillicons.dev/icons?i=matplotlib)" height="40"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=numpy" height="40" alt="NumPy"/>
+  <img src="https://skillicons.dev/icons?i=pandas" height="40" alt="Pandas"/>
+  <img src="https://skillicons.dev/icons?i=matplotlib" height="40" alt="Matplotlib"/>
+  <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="Scikit-learn"/>
+  <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch"/>
+</p>
 
-Python | NumPy | Pandas | Matplotlib | Data Cleaning | EDA | Data Visualization
+**Skills:** Python | NumPy | Pandas | Matplotlib | Scikit-learn | PyTorch | Data Cleaning | EDA | Data Visualization
+
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
